@@ -1,0 +1,35 @@
+HOA DON DIEN TU - MAU DEMO BLOCKCHAIN
+
+So hoa don: HD0001
+Ngay lap: 2025-11-25
+
+=== THONG TIN BEN BAN ===
+Ten don vi: CONG TY TNHH ABC
+Ma so thue: 0101234567
+Dia chi: 123 Duong A, Quan B, TP. HCM
+So dien thoai: 0901 234 567
+
+=== THONG TIN BEN MUA ===
+Ten don vi: CONG TY TNHH XYZ
+Ma so thue: 0312345678
+Dia chi: 45 Duong C, Quan D, TP. HCM
+So dien thoai: 0908 765 432
+
+=== DANH SACH HANG HOA / DICH VU ===
+1. Dich vu tu van giai phap Blockchain
+   So luong: 10 gio
+   Don gia: 1,000,000 VND
+   Thanh tien: 10,000,000 VND
+
+2. Phi trien khai he thong
+   So luong: 1 goi
+   Don gia: 5,000,000 VND
+   Thanh tien: 5,000,000 VND
+
+=== TONG KET ===
+Tong tien truoc thue: 15,000,000 VND
+Thue VAT (10%): 1,500,000 VND
+Tong thanh toan: 16,500,000 VND
+
+Hinh thuc thanh toan: Chuyen khoan
+Ghi chu: Hoa don demo dung trong do an "Ung dung Blockchain trong quan ly thue".
